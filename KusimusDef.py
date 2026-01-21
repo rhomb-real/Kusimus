@@ -1,5 +1,6 @@
 import os
 import glob
+import random
 
 def andmete_lugemine_failidest(vas: list, kus: list, testitud: list):
     """
@@ -18,15 +19,49 @@ def andmete_lugemine_failidest(vas: list, kus: list, testitud: list):
     n=len(kus)
     pass
 
-def andmete_salvestamine_failidesse(vas: list, kus: list, testitud: list):
-   
+def testimine(N: int, M: int):
+    N = random.randint(1, len(kus))
+    M = random.randint()
+    takers = []
+    losers = []
+    correctlist = []
+    for M in loop():
+        nimi = input("User nimi on: ")
+        for N in loop():
+            correct = 0
+            question = random.randint(1, len(kus))
+            answer = input(f"{nimi}, what is the answer to {kus[question]? ")
+            if answer == vas[question]:
+              correct += 1
+              print("Correct!")
+              kus.remove[question]
+              vas.remove[question]
+            else:
+              print("Wrong...")
+              kus.remove[question]
+              vas.remove[question]
+            if correct > 50 % N:
+               print("Pass!")
+               takers.append(nimi)
+               correctlist.append(correct)
+            else:
+               print("Fail...")
+               takers.append(nimi)
+               losers.append(nimi)
+               correctlist.append(correct)
+    
     pass
-
-def testimine():
+def andmete_salvestamine_failidesse(oiged, valed, koik, loserlist: string, winnerlist: string):
+    takers.sort()
+    losers.sort()
+    for i in takers():
+        oiged.write(f"{i} on correct[i] õiged")
+    for i in losers():
+        valed.write(f"{losers}")
     pass
 
 def emaili_saatmine():
     pass
 
-def k�simuste_lisamine():
+def küsimuste_lisamine():
     pass
