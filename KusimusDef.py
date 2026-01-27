@@ -1,24 +1,30 @@
 import os
 import glob
 import random
+vas = []
+kus = []
+testitud = []
 
 def andmete_lugemine_failidest(vas: list, kus: list, testitud: list):
     """
     Reads data from files
     """
     data=list(input("Create list of data to append: "))
-    choice=input("Choose data to append: 1: kusimused, 2: vastused, 3: testitud")
+    choice=input("Choose data to append: 1: kusimused, 2: vastused")
     if choice == 1:
         kus.append(data)
+        with open(kusimused.txt, "a", encoding="utf-8") as f:
+            f.write(kus)
+            f.close
     if choice == 2:
         vas.append(data)
-    if choice == 3:
-        testitud(data)
+        with open(vastused.txt, "a", encoding="utf-8") as f:
+            f.write(vas)
+            f.close
     else:
         print("What?")
     n=len(kus)
-    pass
-
+ 
 def testimine(N: int, M: int):
     N = random.randint(1, len(kus))
     M = random.randint()
@@ -33,11 +39,11 @@ def testimine(N: int, M: int):
             answer = input(f"{nimi}, what is the answer to {kus[question]? ")
             if answer == vas[question]:
               correct += 1
-              print("Correct!")
+              print("Oige!")
               kus.remove[question]
               vas.remove[question]
             else:
-              print("Wrong...")
+              print("Vale...")
               kus.remove[question]
               vas.remove[question]
             if correct > 50 % N:
@@ -61,6 +67,7 @@ def andmete_salvestamine_failidesse(oiged, valed, koik, loserlist: string, winne
     pass
 
 def emaili_saatmine():
+
     pass
 
 def küsimuste_lisamine():
